@@ -1,1 +1,3 @@
 Welcome to the ContreChess wiki!
+
+ContreChess uses [ZeroNet](https://zeronet.io/) for its storage, distribution infrastructure. There is no central server hosting ContreChess data or game play. Check out ZeroNet's Github [page](https://github.com/HelloZeroNet/ZeroNet)![ZeroNet Github Page](https://github.com/favicon.ico) for more information on how ZeroNet works. Alternatively, checkout their [documentation](https://zeronet.readthedocs.io/en/latest/).
